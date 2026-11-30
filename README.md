@@ -115,7 +115,7 @@ fc/                         Fundamentos de Computadores (temas 1–6)
 ip/                         Introducción a la Programación (temas 0–5 y prácticas 1–7)
   index.html                Portada de IP (la genera assets/js/hub.js)
   teoria/
-    guia.html               Guía de teoría de los temas 0–5 (tablas y ordenación en #t5), simulador de la máquina secuencial (#t4-8)
+    guia.html               Guía de teoría de los temas 0–5 (tablas y ordenación en #t5), simulador de la máquina secuencial (#t4-8) y de tablas (#t5-6)
                             y anexos: SP → C++ (#a-1), esquemas (#a-2) y códigos de Wooclap (#a-3)
     autotest.html           Tests de cada tema, del C++ de prácticas (198 preguntas) y test general
   practicas/
@@ -130,6 +130,7 @@ ip/                         Introducción a la Programación (temas 0–5 y prá
     autotest.js
     resaltado.js            Resaltado de C++ y de la notación SP (el resto de la guía es assets/js/guia.js)
     maquina.js              Simulador de la máquina secuencial (primer modelo)
+    tablas.js               Simulador de tablas en C++: recorridos, búsquedas, matrices y ordenación (tema 5)
     data/banco.js           Banco de preguntas del autotest (IP.ORDER: temas 0–4, bloque 6 = tema 5 y bloque 5 = C++)
 gohp/                       Gestión de Organizaciones y Habilidades Profesionales (temas 1–11 y seminarios de ética y de salidas profesionales)
   index.html                Portada de GOHP (la genera assets/js/hub.js)
